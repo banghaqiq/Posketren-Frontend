@@ -18,6 +18,14 @@ export type PaperPreset = 'td110d' | 'a6';
  * Contains both Resi Atas and Resi Bawah with middle cutting line.
  * Guaranteed zero overflow and strictly 1 page on Blueprint TD110D thermal heads.
  */
+const escapeHtml = (unsafe: string): string =>
+  String(unsafe ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#039;');
+
 export const generateA6PrintHtml = (
   pkg: PackageItem,
   qrDataUrl: string,
@@ -27,16 +35,16 @@ export const generateA6PrintHtml = (
   const pageWidth = isTD110D ? '100mm' : '105mm';
   const pageHeight = isTD110D ? '150mm' : '148mm';
   const labelHeight = isTD110D ? '64.5mm' : '64mm';
-  const titleDoc = isTD110D ? `TD110D_RESI_${pkg.id || 'PKG'}` : `A6_RESI_${pkg.id || 'PKG'}`;
+  const titleDoc = escapeHtml(isTD110D ? `TD110D_RESI_${pkg.id || 'PKG'}` : `A6_RESI_${pkg.id || 'PKG'}`);
 
-  const recipientName = (pkg.recipientName || 'Santri').toUpperCase();
+  const recipientName = escapeHtml((pkg.recipientName || 'Santri').toUpperCase());
   const isPengasuhOrAnonim =
     (pkg.recipientName || '').includes('Keluarga Pengasuh') || pkg.recipientId === 'ANONIM';
-  const asrama = isPengasuhOrAnonim ? '-' : (pkg.asrama || '-');
-  const wilayah = isPengasuhOrAnonim ? 'Keluarga Pengasuh' : (pkg.wilayah || 'Pos Paket');
-  const dateStr = pkg.dateReceived || new Date().toISOString().slice(0, 10);
-  const timeStr = pkg.arrivalTime ? `${pkg.arrivalTime}` : '';
-  const posId = pkg.id || 'PKG-NJ';
+  const asrama = escapeHtml(isPengasuhOrAnonim ? '-' : (pkg.asrama || '-'));
+  const wilayah = escapeHtml(isPengasuhOrAnonim ? 'Keluarga Pengasuh' : (pkg.wilayah || 'Pos Paket'));
+  const dateStr = escapeHtml(pkg.dateReceived || new Date().toISOString().slice(0, 10));
+  const timeStr = escapeHtml(pkg.arrivalTime ? `${pkg.arrivalTime}` : '');
+  const posId = escapeHtml(pkg.id || 'PKG-NJ');
 
   const renderSingleLabelHtml = (
     copyType: 'PENERIMA / PAKET' | 'ARSIP POS / SERAH TERIMA'
