@@ -16,11 +16,14 @@ import {
 } from 'lucide-react';
 
 const ViewLoading = () => (
-  <div className="flex items-center justify-center p-12">
-    <div className="flex items-center gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400">
-      <div className="w-4 h-4 border-2 border-blue-600 border-t-transparent rounded-full animate-spin" />
-      <span>Memuat data...</span>
+  <div className="space-y-4 p-4 sm:p-6 animate-pulse" aria-busy="true" aria-label="Memuat tampilan">
+    <div className="h-8 w-48 bg-slate-200 dark:bg-slate-800 rounded-xl" />
+    <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+      <div className="h-24 bg-slate-200 dark:bg-slate-800 rounded-2xl" />
+      <div className="h-24 bg-slate-200 dark:bg-slate-800 rounded-2xl" />
+      <div className="h-24 bg-slate-200 dark:bg-slate-800 rounded-2xl" />
     </div>
+    <div className="h-64 bg-slate-200 dark:bg-slate-800 rounded-2xl" />
   </div>
 );
 
