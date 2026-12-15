@@ -10,8 +10,12 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: 'POSKETREN NJ — Sistem Ekspedisi Paket & Barang Pondok Pesantren Nurul Jadid',
-  description: 'Sistem manajemen ekspedisi paket & barang santri Pondok Pesantren Nurul Jadid',
+  title: 'Paket In — Sistem Ekspedisi Paket & Barang Pondok Pesantren Nurul Jadid',
+  description: 'Paket In — Sistem manajemen ekspedisi paket & barang santri Pondok Pesantren Nurul Jadid',
+  icons: {
+    icon: '/favicon.webp',
+    apple: '/favicon.webp',
+  },
 };
 
 export const viewport: Viewport = {

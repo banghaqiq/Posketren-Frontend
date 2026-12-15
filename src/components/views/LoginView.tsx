@@ -89,11 +89,11 @@ export const LoginView: React.FC<LoginViewProps> = ({
               initial={{ scale: 0.8, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               transition={{ delay: 0.15, duration: 0.4 }}
-              className="inline-flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-white/10 backdrop-blur-md border border-white/20 mb-3 shadow-lg"
+              className="inline-flex items-center justify-center w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-white p-1.5 mb-3 shadow-lg overflow-hidden"
             >
-              <Package className="w-6 h-6 sm:w-7 sm:h-7 text-white" />
+              <img src="/logo-aplikasi.webp" alt="Paket In" className="w-full h-full object-contain" />
             </motion.div>
-            <h2 className="text-xl sm:text-2xl font-extrabold tracking-tight">POSKETREN NJ</h2>
+            <h2 className="text-xl sm:text-2xl font-extrabold tracking-tight">Paket In</h2>
             <p className="text-xs text-blue-100 mt-0.5">Pondok Pesantren Nurul Jadid Paiton</p>
             <div className="mt-3 inline-block px-3 py-1 rounded-full bg-blue-950/40 border border-blue-400/30 text-[11px] font-semibold text-blue-200">
               Sistem Manajemen Ekspedisi & Jastip Santri

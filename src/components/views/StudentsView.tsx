@@ -177,7 +177,7 @@ export const StudentsView: React.FC = () => {
       const workbook = XLSX.utils.book_new();
       XLSX.utils.book_append_sheet(workbook, worksheet, 'Template Santri');
 
-      XLSX.writeFile(workbook, 'Template_Import_Santri_POSKETREN.xlsx');
+      XLSX.writeFile(workbook, 'Template_Import_Santri_PaketIn.xlsx');
       showToast('Template Excel Santri berhasil diunduh!', 'success');
     } catch (err) {
       console.error(err);
@@ -647,7 +647,7 @@ export const StudentsView: React.FC = () => {
                       Langkah 1: Unduh Format Template Resmi
                     </div>
                     <div className="text-[11px] text-blue-700 dark:text-blue-400 mt-0.5">
-                      Gunakan template kolom yang sudah disesuaikan dengan database POSKETREN (niup, nama_lengkap, jenis_kelamin, wilayah, daerah).
+                      Gunakan template kolom yang sudah disesuaikan dengan database Paket In (niup, nama_lengkap, jenis_kelamin, wilayah, daerah).
                     </div>
                   </div>
                   <button
@@ -681,7 +681,7 @@ export const StudentsView: React.FC = () => {
                       {excelFileName ? excelFileName : 'Klik untuk Memilih File Excel (.xlsx / .xls)'}
                     </p>
                     <p className="text-[11px] text-slate-400 dark:text-slate-500 mt-0.5">
-                      Data akan otomatis diparse dan dihubungkan ke database POSKETREN
+                      Data akan otomatis diparse dan dihubungkan ke database Paket In
                     </p>
                   </div>
                 </div>

@@ -243,7 +243,7 @@ export const ManifestView: React.FC<ManifestViewProps> = ({
       const workbook = XLSX.utils.book_new();
       XLSX.utils.book_append_sheet(workbook, worksheet, 'Manifest Paket');
 
-      const fileName = `Manifest_POSKETREN_${exportPeriod}_${Date.now()}.xlsx`;
+      const fileName = `Manifest_PaketIn_${exportPeriod}_${Date.now()}.xlsx`;
       XLSX.writeFile(workbook, fileName);
       showToast(`Manifest Excel (${list.length} data) berhasil diunduh!`, 'success');
       setIsExportMenuOpen(false);
@@ -271,7 +271,7 @@ export const ManifestView: React.FC<ManifestViewProps> = ({
       doc.setFontSize(14);
       doc.text('REKAPITULASI MANIFEST EKSPEDISI PAKET & JASTIP', 14, 15);
       doc.setFontSize(10);
-      doc.text('Pondok Pesantren Nurul Jadid Paiton - POSKETREN NJ', 14, 21);
+      doc.text('Pondok Pesantren Nurul Jadid Paiton - Paket In', 14, 21);
       doc.text(
         `Periode: ${exportPeriod.toUpperCase()} • Total Data: ${list.length} Paket • Dicetak: ${new Date().toLocaleString('id-ID')}`,
         14,
@@ -315,7 +315,7 @@ export const ManifestView: React.FC<ManifestViewProps> = ({
         alternateRowStyles: { fillColor: [248, 250, 252] },
       });
 
-      const fileName = `Manifest_POSKETREN_${exportPeriod}_${Date.now()}.pdf`;
+      const fileName = `Manifest_PaketIn_${exportPeriod}_${Date.now()}.pdf`;
       doc.save(fileName);
       showToast(`Manifest PDF (${list.length} data) berhasil diunduh!`, 'success');
       setIsExportMenuOpen(false);

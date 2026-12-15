@@ -53,7 +53,7 @@ export const generateA6PrintHtml = (
       <!-- 1. Header (Full text on white background) -->
       <div class="header">
         <div class="header-brand">
-          <div class="brand-title">POSKETREN NURUL JADID</div>
+          <div class="brand-title">Paket In • Nurul Jadid</div>
           <div class="brand-sub">Paiton Probolinggo Jawa Timur</div>
         </div>
 
@@ -107,7 +107,7 @@ export const generateA6PrintHtml = (
         ${
           copyType === 'PENERIMA / PAKET'
             ? `<span>Wajib diambil di Pos Paket • Simpan resi ini dengan baik</span>
-               <span class="footer-pos">POSKETREN NJ</span>`
+               <span class="footer-pos">Paket In</span>`
             : `<span>Tanda Tangan Santri: ________________</span>
                <span>Paraf Petugas: ____________</span>`
         }
@@ -592,7 +592,7 @@ export const LabelPrintModal: React.FC<LabelPrintModalProps> = ({ isOpen, onClos
         <div className="border-b border-black pb-1 flex items-start justify-between leading-tight">
           <div>
             <h2 className="text-[10.5px] font-normal tracking-wide uppercase leading-none text-black">
-              POSKETREN NURUL JADID
+              Paket In • Nurul Jadid
             </h2>
             <p className="text-[7px] font-normal text-black tracking-tight leading-tight mt-0.5 uppercase">
               Paiton Probolinggo Jawa Timur
@@ -685,7 +685,7 @@ export const LabelPrintModal: React.FC<LabelPrintModalProps> = ({ isOpen, onClos
           {copyType === 'PENERIMA / PAKET' ? (
             <>
               <span className="truncate">Wajib diambil di Pos Paket • Simpan resi ini dengan baik</span>
-              <span className="font-mono shrink-0 pl-1 font-normal">POSKETREN NJ</span>
+              <span className="font-mono shrink-0 pl-1 font-normal">Paket In</span>
             </>
           ) : (
             <>

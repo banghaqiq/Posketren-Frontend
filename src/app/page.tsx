@@ -313,11 +313,11 @@ function MainApp() {
   if (loadingInitial) {
     return (
       <div className="min-h-screen bg-slate-50 dark:bg-slate-950 flex flex-col items-center justify-center p-4 transition-colors">
-        <div className="w-12 h-12 rounded-2xl bg-blue-600 text-white flex items-center justify-center font-bold text-lg animate-pulse mb-3 shadow-lg shadow-blue-500/20">
-          NJ
+        <div className="w-14 h-14 rounded-2xl bg-white p-1.5 flex items-center justify-center animate-pulse mb-3 shadow-lg border border-slate-200 dark:border-slate-800 overflow-hidden">
+          <img src="/logo-aplikasi.webp" alt="Paket In" className="w-full h-full object-contain" />
         </div>
         <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">
-          Memuat Sistem POSKETREN NJ...
+          Memuat Sistem Paket In...
         </p>
       </div>
     );

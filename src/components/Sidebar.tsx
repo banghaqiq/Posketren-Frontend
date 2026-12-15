@@ -152,8 +152,8 @@ export const Sidebar: React.FC<SidebarProps> = ({
         {/* Mobile Header with Close Button */}
         <div className="flex md:hidden items-center justify-between pb-3 border-b border-slate-200 dark:border-slate-800">
           <div className="flex items-center gap-2">
-            <div className="w-7 h-7 rounded-xl bg-blue-600 text-white flex items-center justify-center font-black text-xs shadow-xs">
-              NJ
+            <div className="w-7 h-7 rounded-xl bg-white border border-slate-200 dark:border-slate-700 flex items-center justify-center overflow-hidden p-0.5 shadow-xs">
+              <img src="/favicon.webp" alt="Paket In" className="w-full h-full object-contain" />
             </div>
             <div>
               <div className="text-xs font-bold text-slate-900 dark:text-white uppercase tracking-wider">

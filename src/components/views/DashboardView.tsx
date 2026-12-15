@@ -98,7 +98,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
         <div className="w-10 h-10 rounded-2xl bg-blue-100 dark:bg-blue-900/40 text-blue-600 flex items-center justify-center mx-auto">
           <Layers className="w-5 h-5 animate-spin" />
         </div>
-        <p>Memuat data analitik & metrik operasional Posketren...</p>
+        <p>Memuat data analitik & metrik operasional Paket In...</p>
       </div>
     );
   }
@@ -120,7 +120,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
             Pusat Monitoring Sirkulasi Ekspedisi Santri
           </div>
           <h2 className="text-xl sm:text-2xl font-extrabold tracking-tight leading-tight">
-            Dashboard Operasional POSKETREN NJ
+            Dashboard Operasional Paket In
           </h2>
           <p className="text-xs sm:text-sm text-blue-100/90 mt-1.5 leading-relaxed">
             Data terpadu arus paket masuk, status distribusi asrama, penyitaan keamanan, dan pemantauan layanan jastip santri Nurul Jadid.

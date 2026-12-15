@@ -119,7 +119,9 @@ export const PublicTrackingView: React.FC<PublicTrackingViewProps> = ({ onGoToLo
             </div>
             <div>
               <h1 className="text-sm font-extrabold text-slate-900 dark:text-white tracking-tight">
-                POSKETREN NJ
+                <div className="flex items-center gap-2">
+              <img src="/logo-web.webp" alt="Paket In" className="h-7 w-auto object-contain rounded bg-white px-1.5 py-0.5" />
+            </div>
               </h1>
               <p className="text-[11px] text-slate-500 dark:text-slate-400">
                 Pondok Pesantren Nurul Jadid Paiton
@@ -555,7 +557,7 @@ export const PublicTrackingView: React.FC<PublicTrackingViewProps> = ({ onGoToLo
 
       {/* Footer */}
       <footer className="mt-auto border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 py-4 px-6 text-center text-xs text-slate-500 dark:text-slate-400 transition-colors">
-        Pondok Pesantren Nurul Jadid © 2026 — Sistem Ekspedisi Paket & Jastip POSKETREN NJ
+        Pondok Pesantren Nurul Jadid © 2026 — Sistem Ekspedisi Paket & Jastip Paket In
       </footer>
     </div>
   );

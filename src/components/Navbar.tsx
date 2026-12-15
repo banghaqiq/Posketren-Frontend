@@ -84,19 +84,18 @@ export const Navbar: React.FC<NavbarProps> = ({
           )}
 
           <div className="flex items-center gap-2 sm:gap-2.5 min-w-0">
-            <div className="flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-gradient-to-tr from-blue-700 to-blue-500 text-white shadow-md shadow-blue-500/20 shrink-0">
-              <Package className="w-4 h-4 sm:w-5 sm:h-5" />
-            </div>
-            <div className="min-w-0">
+            <img
+              src="/logo-web.webp"
+              alt="Paket In"
+              className="h-7 sm:h-8 w-auto object-contain rounded-md bg-white px-1.5 py-0.5 shrink-0"
+            />
+            <div className="min-w-0 hidden sm:block">
               <div className="flex items-center gap-1 sm:gap-1.5">
-                <h1 className="font-extrabold text-slate-900 dark:text-white text-xs sm:text-base tracking-tight leading-none truncate">
-                  POSKETREN NJ
-                </h1>
-                <span className="hidden sm:inline-block px-1.5 py-0.5 text-[9px] font-bold bg-blue-50 dark:bg-blue-950 text-blue-600 dark:text-blue-400 border border-blue-200 dark:border-blue-800 rounded">
+                <span className="inline-block px-1.5 py-0.5 text-[9px] font-bold bg-blue-50 dark:bg-blue-950 text-blue-600 dark:text-blue-400 border border-blue-200 dark:border-blue-800 rounded">
                   v1.0
                 </span>
               </div>
-              <p className="text-[9px] sm:text-[10px] text-slate-500 dark:text-slate-400 hidden xs:block truncate mt-0.5">
+              <p className="text-[9px] sm:text-[10px] text-slate-500 dark:text-slate-400 truncate mt-0.5">
                 PP. Nurul Jadid Paiton
               </p>
             </div>
