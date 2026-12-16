@@ -193,8 +193,8 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
         {/* Telah Diterima */}
         <div className="bg-white dark:bg-slate-900 p-3 sm:p-4 lg:p-5 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-xs hover:border-blue-400 transition flex flex-col justify-between">
           <div className="flex items-center justify-between text-slate-400 dark:text-slate-500 mb-2">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 truncate">
-              Telah Diterima
+            <span className="text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 leading-tight">
+              Diterima Santri
             </span>
             <div className="p-1 sm:p-1.5 rounded-xl bg-emerald-50 dark:bg-emerald-900/40 text-emerald-600 dark:text-emerald-400 shrink-0">
               <CheckCircle2 className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
@@ -264,7 +264,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
             </div>
             <button
               onClick={() => setActiveTab('manifest')}
-              className="text-xs font-bold text-blue-600 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-300 flex items-center gap-1 cursor-pointer shrink-0 min-h-[36px]"
+              className="text-xs font-bold text-blue-600 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-300 bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-800 px-3 py-1.5 rounded-xl flex items-center gap-1 cursor-pointer shrink-0 min-h-[36px] transition"
             >
               <span>Manifest</span>
               <ArrowUpRight className="w-3.5 h-3.5" />
@@ -303,7 +303,11 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                   <div className="flex items-center justify-between text-xs">
                     <div className="min-w-0 pr-2">
                       <div className="font-bold text-slate-800 dark:text-slate-200 truncate">
-                        {pkg.recipientName}
+                        {pkg.recipientName
+                          ? pkg.recipientName
+                              .toLowerCase()
+                              .replace(/\b\w/g, (c) => c.toUpperCase())
+                          : '-'}
                       </div>
                       <div className="text-[10px] text-slate-500 dark:text-slate-400">
                         {pkg.asrama &&
@@ -368,13 +372,17 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                       </td>
                       <td className="px-4 py-3">
                         <div className="font-bold text-slate-800 dark:text-slate-200">
-                          {pkg.recipientName}
+                          {pkg.recipientName
+                            ? pkg.recipientName
+                                .toLowerCase()
+                                .replace(/\b\w/g, (c) => c.toUpperCase())
+                            : '-'}
                         </div>
                         <div className="text-[10px] text-slate-500 dark:text-slate-400">
                           {pkg.asrama && !pkg.recipientName.includes('Keluarga Pengasuh') && pkg.recipientId !== 'ANONIM' ? `${pkg.asrama} • ` : ''}{pkg.wilayah}
                         </div>
                       </td>
-                      <td className="px-4 py-3">
+                      <td className="px-4 py-3 whitespace-nowrap">
                         <span
                           className={`whitespace-nowrap px-2 py-0.5 rounded-md text-[10px] font-bold ${
                             pkg.type === 'jastip'
@@ -385,7 +393,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                           {pkg.type === 'jastip' ? 'Jastip 24h' : 'Reguler'}
                         </span>
                       </td>
-                      <td className="px-4 py-3">
+                      <td className="px-4 py-3 whitespace-nowrap">
                         {getStatusBadge(pkg.status)}
                       </td>
                       <td className="px-4 py-3 text-right">
@@ -437,10 +445,13 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                       {log.title}
                     </span>
                     <span className="text-[10px] text-slate-400 dark:text-slate-500 font-mono shrink-0">
-                      {new Date(log.created_at || log.timestamp).toLocaleTimeString('id-ID', {
-                        hour: '2-digit',
-                        minute: '2-digit',
-                      })}
+                      {new Date(log.created_at || log.timestamp)
+                        .toLocaleTimeString('id-ID', {
+                          hour: '2-digit',
+                          minute: '2-digit',
+                        })
+                        .replace('.', ':')}{' '}
+                      WIB
                     </span>
                   </div>
                   <p className="text-slate-600 dark:text-slate-400 text-[11px] leading-relaxed line-clamp-2">

@@ -87,7 +87,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             <img
               src="/logo-web.webp"
               alt="Paket In"
-              className="h-7 sm:h-8 w-auto object-contain rounded-md bg-white px-1.5 py-0.5 shrink-0"
+              className="h-9 sm:h-10 w-auto object-contain rounded-lg bg-white px-2 py-0.5 shrink-0"
             />
             <div className="min-w-0 hidden sm:block">
               <div className="flex items-center gap-1 sm:gap-1.5">
@@ -144,7 +144,14 @@ export const Navbar: React.FC<NavbarProps> = ({
                 />
               ) : (
                 <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-blue-50 dark:bg-blue-900/40 border border-blue-200 dark:border-blue-800 text-blue-700 dark:text-blue-300 flex items-center justify-center font-bold text-xs uppercase shadow-xs shrink-0">
-                  {currentUser.name ? currentUser.name.slice(0, 2) : 'US'}
+                  {currentUser.name
+                    ? currentUser.name
+                        .trim()
+                        .split(/\s+/)
+                        .slice(0, 2)
+                        .map((w) => w[0])
+                        .join('')
+                    : 'PI'}
                 </div>
               )}
 

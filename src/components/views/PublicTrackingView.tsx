@@ -494,7 +494,7 @@ export const PublicTrackingView: React.FC<PublicTrackingViewProps> = ({ onGoToLo
             <motion.div
               whileHover={{ y: -3 }}
               transition={{ duration: 0.2 }}
-              className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200 dark:border-slate-800 shadow-xs space-y-3"
+              className="bg-white dark:bg-slate-900 rounded-2xl p-5 sm:p-6 border border-amber-200/80 dark:border-amber-800/60 shadow-xs space-y-3"
             >
               <div className="w-10 h-10 rounded-2xl bg-amber-50 dark:bg-amber-900/50 text-amber-600 dark:text-amber-300 flex items-center justify-center font-bold">
                 <UtensilsCrossed className="w-5 h-5" />
@@ -515,7 +515,7 @@ export const PublicTrackingView: React.FC<PublicTrackingViewProps> = ({ onGoToLo
             <motion.div
               whileHover={{ y: -3 }}
               transition={{ duration: 0.2 }}
-              className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200 dark:border-slate-800 shadow-xs space-y-3"
+              className="bg-white dark:bg-slate-900 rounded-2xl p-5 sm:p-6 border border-rose-200/80 dark:border-rose-800/60 shadow-xs space-y-3"
             >
               <div className="w-10 h-10 rounded-2xl bg-rose-50 dark:bg-rose-900/50 text-rose-600 dark:text-rose-300 flex items-center justify-center font-bold">
                 <ShieldAlert className="w-5 h-5" />
@@ -534,7 +534,7 @@ export const PublicTrackingView: React.FC<PublicTrackingViewProps> = ({ onGoToLo
           </div>
 
           {/* Operational Hours & Contact Banner */}
-          <div className="bg-gradient-to-r from-blue-900 to-indigo-900 rounded-3xl p-6 sm:p-8 text-white shadow-md flex flex-col md:flex-row items-center justify-between gap-6">
+          <div className="bg-gradient-to-r from-blue-900 to-indigo-900 rounded-2xl p-5 sm:p-7 text-white shadow-md flex flex-col md:flex-row items-center justify-between gap-5">
             <div className="space-y-2 text-center md:text-left">
               <span className="px-3 py-1 bg-white/10 rounded-full text-[11px] font-semibold text-blue-200 border border-white/10">
                 Jam Operasional Pos Paket Pusat
